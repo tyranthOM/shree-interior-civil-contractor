@@ -193,47 +193,19 @@ ul {
 .brand-logo {
   display: flex;
   align-items: center;
-  gap: 12px;
 }
 
-.logo-emblem {
-  width: 44px;
-  height: 44px;
-  background: radial-gradient(circle, var(--accent-gold) 0%, var(--accent-gold-dark) 100%);
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 2px 10px rgba(212, 175, 55, 0.4);
-  border: 1.5px solid #fff;
+.brand-logo-img {
+  height: 54px;
+  width: auto;
+  border-radius: 4px;
+  display: block;
+  object-fit: contain;
+  transition: var(--transition);
 }
 
-.shree-symbol {
-  font-family: var(--font-heading);
-  font-size: 1.5rem;
-  color: var(--primary-maroon-dark);
-  font-weight: 800;
-}
-
-.logo-text {
-  display: flex;
-  flex-direction: column;
-}
-
-.brand-title {
-  font-family: var(--font-heading);
-  font-size: 1.25rem;
-  font-weight: 800;
-  color: var(--primary-maroon);
-  letter-spacing: 1px;
-}
-
-.brand-subtitle {
-  font-size: 0.68rem;
-  letter-spacing: 2px;
-  font-weight: 700;
-  color: var(--accent-gold-dark);
-  text-transform: uppercase;
+.brand-logo-img:hover {
+  transform: scale(1.02);
 }
 
 .nav-links {
@@ -1206,33 +1178,14 @@ ul {
 .footer-logo {
   display: flex;
   align-items: center;
-  gap: 12px;
-  margin-bottom: 18px;
+  margin-bottom: 16px;
 }
 
-.shree-symbol-sm {
-  width: 36px;
-  height: 36px;
-  background: var(--accent-gold);
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: var(--font-heading);
-  font-size: 1.3rem;
-  color: var(--charcoal-dark);
-  font-weight: 800;
-}
-
-.footer-logo h3 {
-  color: #ffffff;
-  font-size: 1.15rem;
-}
-
-.footer-logo span {
-  font-size: 0.65rem;
-  letter-spacing: 2px;
-  color: var(--accent-gold);
+.footer-logo-img {
+  height: 60px;
+  width: auto;
+  border-radius: 4px;
+  object-fit: contain;
 }
 
 .brand-col p {
