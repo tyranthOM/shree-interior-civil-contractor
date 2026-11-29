@@ -254,6 +254,35 @@ img {
   color: var(--color-muted);
 }
 
+/* Client Notes - Small, Minimal & Humanized */
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.note-card {
+  background-color: var(--color-bg-light);
+  border: 1px solid var(--color-border);
+  padding: 20px;
+  border-radius: 4px;
+}
+
+.note-text {
+  font-size: 0.92rem;
+  color: var(--color-dark);
+  line-height: 1.6;
+  margin-bottom: 12px;
+  font-style: normal;
+}
+
+.note-author {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-maroon);
+}
+
 /* Contact Layout */
 .contact-layout {
   display: grid;
